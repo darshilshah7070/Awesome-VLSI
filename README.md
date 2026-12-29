@@ -87,6 +87,7 @@
 - [Icarus Verilog](https://github.com/steveicarus/iverilog) - Verilog simulation and synthesis
 - [GHDL](https://github.com/ghdl/ghdl) - VHDL simulator
 - [Questa](https://eda.sw.siemens.com/en-US/ic/questa/) - Commercial simulator (free starter edition)
+- [GateMeld](https://gatemeld.com/) - Browser digital logic simulator with K-Map solver and HDL testbench export
 
 ### Waveform Viewers
 - [GTKWave](http://gtkwave.sourceforge.net/) - Waveform viewer
